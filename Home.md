@@ -1,3 +1,6 @@
 Welcome to the course wiki!
 
-- [[Final project]]]
+- [[Notebook and HTML conversion]]
+- [[Final project]]
+
+
