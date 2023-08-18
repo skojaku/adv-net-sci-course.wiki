@@ -9,11 +9,11 @@ and enter the environment by
 ```bash 
 conda activate <any environment name you like>
 ```
-3. **Use `mamba` to save time**: `conda` is notoriously slow when installing a new package. Use `mamba` to save your time, which offers the same functionality as conda but is substantially faster.
+- **Use `mamba` to save time**: `conda` is notoriously slow when installing a new package. Use `mamba` to save your time, which offers the same functionality as conda but is substantially faster.
 ```bash
 conda install -c conda-forge mamba -y
 ```
-4. **Record your python package essentials**: It is often a good idea to create a list of essential python packages for your projects. Here is mine.
+- **Record your python package essentials**: It is often a good idea to create a list of essential python packages for your projects. Here is mine.
 ```
 mamba install -c conda-forge graph-tool scikit-learn numpy numba scipy pandas polars networkx seaborn matplotlib gensim ipykernel tqdm python-igraph jupytext -y
 ```
