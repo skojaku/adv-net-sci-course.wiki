@@ -4,6 +4,8 @@ Welcome to the course wiki!
 - [[Submitting assignments]]
 - [[Notebook and HTML conversion]]
 - [[Final project]]
+
+# Package Installation 
 - [[Python package installation tip]]
 - [[Installing the graph-tool package]]
 
