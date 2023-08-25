@@ -1,9 +1,14 @@
 Welcome to the course wiki!
 
-- [[Critiques]]
-- [[Submitting assignments]]
-- [[Notebook and HTML conversion]]
-- [[Final project]]
+# Assignments
+
+- **Network of the Week**
+  - [[Critiques]]
+- **Weekly assignment**
+  - [[Submitting assignments]]
+  - [[Notebook and HTML conversion]]
+- **Final project**
+  - [[Final project]]
 
 # Package Installation 
 - [[Python package installation tip]]
