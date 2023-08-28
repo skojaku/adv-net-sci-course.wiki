@@ -14,3 +14,5 @@ Welcome to the course wiki!
 - [[Python package installation tip]]
 - [[Installing the graph-tool package]]
 
+# Coding tips
+- [[Finding and counting duplicated edges]]
