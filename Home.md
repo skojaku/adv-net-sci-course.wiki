@@ -12,6 +12,7 @@ Welcome to the course wiki!
 
 # Package Installation 
 - [[Python package installation tip]]
+- [[Installation tips for Google Colab]]
 - [[Installing the graph-tool package]]
 
 # Coding tips
