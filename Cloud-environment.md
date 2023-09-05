@@ -8,7 +8,7 @@
 2. Launch your Codespace
    - [Run a default Codespace - YouTube](https://www.youtube.com/watch?v=SVaqUjBUdMA)
 3. Done. You are ready to go! 
-   - Try running the first assignment. assignments/m01/assignment.ipynb. It should be able to be run without any problem.
+   - Try running the first assignment, assignments/m01/assignment.ipynb. The python environment is `venv`. It should be able to be run without any problem. Don't forget to specify the *Python environment*!
 
 **Note**: 
 1. Codespace is currently being experimented for this course, and the packages and configurations of the codespaces may be subject to change during the course if necessary. An announcement will be made if any configuration changes are required.
