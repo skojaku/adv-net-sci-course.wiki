@@ -14,7 +14,7 @@ Welcome to the course wiki!
 - [[Python package installation tip]]
 - [[Installation tips for Google Colab]]
 - [[Installing the graph-tool package]]
-- [[Virtual environment]]
+- [[Cloud environment]]
 
 # Coding tips
 - [[Finding and counting duplicated edges]]
