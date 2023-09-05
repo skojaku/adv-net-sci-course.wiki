@@ -13,3 +13,6 @@
 **Note**: 
 1. Codespace is currently being experimented for this course, and the packages and configurations of the codespaces may be subject to change during the course if necessary. An announcement will be made if any configuration changes are required.
 2. I'd strongly encourage you to download the important files. All data are deleted if you delete the codespace. See [here](https://docs.github.com/en/codespaces/getting-started/understanding-the-codespace-lifecycle) for details.
+
+# Google Colab
+[How to run python notebooks directly from github | github tutorial | google colab github - YouTube](https://www.youtube.com/watch?v=rnj5YQnp9HA)
