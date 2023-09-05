@@ -1,0 +1,15 @@
+# Github Codespaces
+
+[GitHub Codespaces](https://github.com/features/codespaces) is a cloud computing service provided by GitHub. It provides a preconfigured computing environment with all the necessary packages installed, allowing you to start coding immediately from any device and operating system. This is a significant advantage over Google Colab, as Colab requires you to install packages each time, whereas GitHub Codespaces eliminates this need. See the following the instruction below to launch your Github Codespace.
+
+1. Prerequisite
+   - GitHub account 
+   - Some familiarity with [VSCode](https://code.visualstudio.com/)
+2. Launch your Codespace
+   - [Run a default Codespace - YouTube](https://www.youtube.com/watch?v=SVaqUjBUdMA)
+3. Done. You are ready to go! 
+   - Try running the first assignment. assignments/m01/assignment.ipynb. It should be able to be run without any problem.
+
+**Note**: 
+1. Codespace is currently being experimented for this course, and the packages and configurations of the codespaces may be subject to change during the course if necessary. An announcement will be made if any configuration changes are required.
+2. I'd strongly encourage you to download the important files. All data are deleted if you delete the codespace. See [here](https://docs.github.com/en/codespaces/getting-started/understanding-the-codespace-lifecycle) for details.
