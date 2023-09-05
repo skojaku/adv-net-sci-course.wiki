@@ -1,6 +1,6 @@
 Welcome to the course wiki!
 
-# Assignments
+# Assignments🔥
 
 - **Network of the Week**
   - [[Critiques]]
@@ -10,10 +10,11 @@ Welcome to the course wiki!
 - **Final project**
   - [[Final project]]
 
-# Package Installation 
+# Setup 🧑‍💻!
 - [[Python package installation tip]]
 - [[Installation tips for Google Colab]]
 - [[Installing the graph-tool package]]
+- [[Virtual environment]]
 
 # Coding tips
 - [[Finding and counting duplicated edges]]
