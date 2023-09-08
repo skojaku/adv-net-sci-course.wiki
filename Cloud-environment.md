@@ -5,9 +5,11 @@
 1. Prerequisite
    - GitHub account 
    - Some familiarity with [VSCode](https://code.visualstudio.com/)
-2. Launch your Codespace
+2. Fork [the course repo](https://github.com/skojaku/adv-net-sci-course/) 
+   -  See [here for how to fork a repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
+3. Open the forked repo, and launch your Codespace
    - [Run a default Codespace - YouTube](https://www.youtube.com/watch?v=SVaqUjBUdMA)
-3. Done. You are ready to go! 
+4. Done. You are ready to go! 
    - Try running the first assignment, assignments/m01/assignment.ipynb. The python environment is `venv`. It should be able to be run without any problem. **Don't forget to specify the Python environment**!
 
 **Note**: 
