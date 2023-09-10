@@ -18,3 +18,6 @@
 
 # Google Colab
 [How to run python notebooks directly from github | github tutorial | google colab github - YouTube](https://www.youtube.com/watch?v=rnj5YQnp9HA)
+
+# Other cloud computing service
+- https://anaconda.cloud/code-in-the-cloud
